@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja" data-design="a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+  <title>熱流体力学研究室 | 工学院大学 工学部 機械工学科</title>
+  <script>
+    const design = new URLSearchParams(location.search).get('design');
+    if (['b','c'].includes(design)) document.documentElement.dataset.design = design;
+  </script>
+  <link rel="stylesheet" href="visit.css">
+  <script src="films.js" defer></script>
+</head>
+<body id="top">
+  <nav class="review" aria-label="デザイン比較">
+    <span>プレビュー</span>
+    <a href="?design=a">A<span> 映像</span></a>
+    <a href="?design=b">B<span> 特集</span></a>
+    <a href="?design=c">C<span> 実験と計算</span></a>
+    <a href="../../index.html">現行サイト</a>
+  </nav>
+  <div class="cover">
+    <header class="wrap">
+      <a class="brand" href="#top">
+        <svg aria-hidden="true" viewBox="0 0 72 64" fill="none" stroke="currentColor" stroke-width="3">
+          <path d="M1 10C36 10 34 4 71 4M1 17C38 17 28 10 71 10M1 24C32 24 26 16 71 16M1 31C27 31 25 20 49 22S65 32 71 32M1 38C27 38 25 49 49 47S65 37 71 37M1 45C32 45 26 53 71 53M1 52C38 52 28 59 71 59"/>
+          <circle cx="46" cy="34.5" r="7.6" fill="currentColor" stroke="none"/>
+        </svg>
+        <span><small>工学院大学 工学部 機械工学科</small>熱流体力学研究室</span>
+      </a>
+      <button class="menu" aria-controls="links" aria-expanded="false" type="button">メニュー</button>
+      <nav id="links" aria-label="研究室">
+        <a href="#themes">研究内容</a>
+        <a href="../../members.html">メンバー</a>
+        <a href="../../publications.html">研究業績</a>
+        <a href="../../access.html">アクセス</a>
+        <a class="visit" href="#join">見学・配属相談</a>
+      </nav>
+    </header>
+    <main>
+      <div class="front wrap">
+        <article class="field">
+          <img src="../../images/headfig002.png" alt="風洞の中で球の表面に沿って曲がる煙の筋">
+          <div>
+            <p class="overline" lang="en">Wind tunnel experiment</p>
+            <h2>ボールの軌道を<br>変える空気の流れ</h2>
+            <a class="inline" href="../research-guide-illustrated.html#ball">風洞実験と空気力の研究</a>
+          </div>
+        </article>
+        <section class="player" aria-label="研究映像">
+          <div class="lead" aria-live="polite">
+            <p class="overline" id="category">分子動力学シミュレーション</p>
+            <h1 id="question">水分子がつくる<br>CO₂のかご</h1>
+            <p id="intro">水分子が二酸化炭素を囲み, 隣り合うかごが面を共有しながら結晶が成長します.</p>
+            <a class="inline" id="read" href="../research-guide-illustrated.html#hydrate">ハイドレートの研究を読む</a>
+          </div>
+          <div class="picture">
+            <div class="frame" data-film="hydrate">
+              <video id="movie" playsinline muted loop preload="metadata"
+                aria-label="CO₂ハイドレートの結晶成長" aria-describedby="explanation"
+                poster="../images/research-assets/guide-media/co2-cage-growth.jpg">
+                <source src="../images/research-assets/guide-media/co2-cage-growth.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="transport">
+              <button id="toggle" type="button" aria-label="再生">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M6 3v18l15-9z"/><path class="pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>
+              </button>
+              <output id="elapsed" for="progress">0:00</output>
+              <input id="progress" type="range" min="0" max="1" step="any" value="0" aria-label="映像の再生位置">
+              <span id="length">0:18</span>
+              <button type="button" id="expand" aria-label="全体映像を拡大表示" aria-haspopup="dialog">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 0v5h-5"/>
+                </svg>
+              </button>
+            </div>
+            <p id="legend">CO₂ハイドレートの成長　245 K / 40 MPa</p>
+            <p id="failure" hidden>映像ファイルはこちらです. <a id="direct">MP4を開く</a></p>
+          </div>
+        </section>
+        <nav class="films" aria-label="再生する研究映像">
+          <button type="button" data-topic="hydrate">
+            <img src="../images/research-assets/guide-media/co2-cage-growth.jpg" alt="">
+            <span><small>結晶成長</small>CO₂<wbr>ハイドレート</span>
+          </button>
+          <button type="button" data-topic="pyrolysis">
+            <img src="../images/research-assets/guide-media/lignin-model.jpg" alt="">
+            <span><small>熱分解と資源循環</small>リグニンの<wbr>分子構造</span>
+          </button>
+          <button type="button" data-topic="interface">
+            <img src="../images/research-assets/guide-media/water-interface.jpg" alt="">
+            <span><small>固液界面</small>表面近くの<wbr>水分子</span>
+          </button>
+        </nav>
+        <details class="caption">
+          <summary>映像の解説・出典</summary>
+          <div id="explanation"></div>
+        </details>
+      </div>
+      <div class="body">
+        <section id="themes" class="wrap section">
+          <div class="section-head">
+            <p class="overline" lang="en">Research</p>
+            <h2>研究内容</h2>
+          </div>
+          <div class="topics">
+            <p>水分子がつくる結晶から道路トンネルの気流まで, 熱と流れに関わる現象を研究しています. 分子の動きを追うシミュレーション, 風洞実験, 数値流体解析を使い分けます.</p>
+            <div class="domains">
+              <div>
+                <h3>分子と材料</h3>
+                <a href="../research-guide-illustrated.html#hydrate">クラスレートハイドレート</a>
+                <a href="../research-guide-illustrated.html#polymer">高分子の結晶化・自己組織化</a>
+                <a href="../research-guide-illustrated.html#pyrolysis">熱分解と資源循環</a>
+                <a href="../research-guide-illustrated.html#interface">分子界面と振動特性</a>
+                <a href="../research-guide-illustrated.html#ceramics">自己治癒セラミックス</a>
+              </div>
+              <div>
+                <h3>流れと輸送</h3>
+                <a href="../research-guide-illustrated.html#ball">物体まわりの流れと空気力</a>
+                <a href="../research-guide-illustrated.html#tunnel">トンネル換気とジェットファン</a>
+                <a href="../research-guide-illustrated.html#droplet">液滴の蒸発</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="students" class="wrap section">
+          <div class="section-head">
+            <p class="overline" lang="en">Student research</p>
+            <h2>卒業研究の例</h2>
+            <a class="inline" href="../../publications.html">研究業績一覧</a>
+          </div>
+          <div class="work">
+            <figure>
+              <img loading="lazy" width="1280" height="560" src="../../images/headfig002.png" alt="風洞で球のまわりの空気の流れを可視化した様子">
+              <figcaption>風洞実験で可視化した球まわりの流れ</figcaption>
+            </figure>
+            <p>2026年3月の日本機械学会関東学生会第65回学生員卒業研究発表講演会で, 当研究室の4年生が発表した研究の一部を紹介します.</p>
+            <article>
+              <h3>ソフトテニスボールはなぜ浮き上がるのか</h3>
+              <p>鈴木雅峰さんは, 打球が浮き上がる「ふく」現象に着目しました. ボールのまわりの空気の流れと, ボールに働く力を数値流体解析で調べた研究です.</p>
+            </article>
+            <article>
+              <h3>液体の水と結晶を分子の並び方で見分ける</h3>
+              <p>光松泰志さんは, 近くにある水分子の配置から液体とハイドレートを区別する指標を探し, 結晶が成長する過程を解析しました.</p>
+            </article>
+            <article>
+              <h3>トンネルの中で車が止まると換気はどう変わるか</h3>
+              <p>坂本圭吾さんは, 天井付近から斜めに空気を送り出すジェットファンを対象に, 停止車両が換気性能に及ぼす影響を数値流体解析で調べました.</p>
+            </article>
+          </div>
+        </section>
+        <section id="join" class="section wrap">
+          <div class="section-head">
+            <p class="overline" lang="en">Visit the lab</p>
+            <h2>見学・配属相談</h2>
+          </div>
+          <div class="contact">
+            <p>研究室の見学や卒業研究の相談を希望する方は, 学年と希望日時を添えて平塚までご連絡ください. 興味のある研究や, 見てみたい実験・計算があれば, ぜひお知らせください.</p>
+            <div class="address">
+              <div><h3>平塚 将起 准教授</h3>
+                <a class="inline" href="mailto:hiratsuka@cc.kogakuin.ac.jp?subject=研究室見学・配属相談">hiratsuka@cc.kogakuin.ac.jp</a>
+              </div>
+              <div><h3>工学院大学 新宿キャンパス</h3>
+                <p>教員居室 A-1776　学生居室 A-1823</p>
+                <a class="inline" href="../../access.html">交通案内・連絡先</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <div>工学院大学 工学部 機械工学科<br><strong>熱流体力学研究室</strong></div>
+      <a href="#top">ページ上部へ</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <h2 id="dialog-title">研究映像</h2>
+      <button type="button" id="dismiss">閉じる</button>
+    </div>
+    <video controls muted playsinline id="full"></video>
+    <div id="credit"></div>
+  </dialog>
+</body>
+</html>
